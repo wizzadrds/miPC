@@ -1,0 +1,3 @@
+# Referencia CPU antes de Curve Optimizer
+
+HWiNFO CSV nuevo, 424 muestras totales; últimas 300 entre 00:34:42 y 00:44:40 (~10 min). CPU Tctl/Tdie media 44.32, min 35.5, max 60.9 °C; potencia total CPU 27.05 W (21.14–47.10), PPT 26.41 W, uso 3.51% (0.8–15.1). Placa 28 °C; GTX 28.81 °C, RTX 31.26 °C. Bomba 2765 RPM, radiador 1350 (1190–2163), SYS2 2441, trasero 1803, inferior monitorizado 1287 RPM. HWiNFO y FanControl activos. Referencia de reposo con actividad de fondo, no carga controlada. Próxima fase prueba CPU repetible con límite térmico 80 °C, previa autorización. Sin cambios de configuración.
