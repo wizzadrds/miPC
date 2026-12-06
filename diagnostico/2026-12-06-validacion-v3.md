@@ -1,0 +1,5 @@
+# Validación V3
+
+Reposo: 20:05:32–20:15:30, 300 muestras. CPU 39,4/43,9/52 °C, radiador 1450/1566,3/1923 RPM, probable bomba 2778,8 RPM media, CPU carga 4,1 %, potencia 27,6 W, GTX 30 °C, RTX 30,9 °C, placa 28,7 °C (medias). Referencia original CPU 44,65 °C media, 53,8 máxima, radiador 1765,3 RPM, carga 4,61 %, potencia 28,2 W. Reposo favorable.
+
+Carga moderada: inicio 20:15:44, duración 559 s, 277 muestras recogidas incluyendo lectura inválida. Error de conversión numérica CSV interrumpió el ensayo; trabajos de carga detenidos mediante finally. Estadísticas numéricas parciales: CPU 56,1/65,9/67,5 °C, radiador 2020/2954,6/3054 RPM, probable bomba 2779,5 RPM media, carga 17,2 %, potencia 45,4 W, GTX 28,9 °C, RTX 28,4 °C, placa 27,4 °C. Referencia original CPU 71,82 media/78,4 máxima, carga 18,29 %, potencia 47,57 W. Resultado favorable provisional, no validación completa. Repetir con validación de filas CSV y parada segura ante datos inválidos persistentes. No atribuir toda diferencia térmica a la curva: potencia y condiciones no idénticas. Mantener V3 provisionalmente.
