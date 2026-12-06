@@ -1,0 +1,3 @@
+# Validación tras activar ReBAR
+
+Usuario activó Re-Size BAR Support y Above 4G en BIOS E7B86AMS.MH0 y reinició. RTX BAR1 pasó de 256 a 16384 MiB; recurso de memoria por encima de 4 GiB confirmado. GTX BAR1 sigue 256 MiB. Confirmación adicional panel NVIDIA recomendada. BAR1 Used no equivale a VRAM consumida. Cinco muestras GTX 0–2%, 7.14–24.73 W, media 11.19 W, 29.3–30.7 °C; RTX 1–6%, 15.17–29.89 W, media 22.91 W, 31.3–33.08 °C. Ambas pantallas activas, ventiladores reportados 0%. GTX vuelve a P8 tras pico breve, sin saturación persistente. RTX Gen3 x8 observado, GTX Gen2 x1. RAM ambos módulos 3200 MT/s, Secure Boot True, FanControl y tarea de inicio Running. Sin cambios remotos. Rendimiento en juegos y estabilidad prolongada pendientes.
