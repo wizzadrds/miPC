@@ -1,0 +1,5 @@
+# Carga CPU de referencia antes del undervolt
+
+07/12/2026 00:45:38–00:55:38, 600.11 s, dos trabajos PowerShell con bloques de 10000 operaciones Math.Sqrt acumuladas, fecha límite común, vigilancia CSV cada segundo, corte 80 °C o telemetría obsoleta. Finalización normal. Iteraciones 465980000 + 466290000 = 932270000. 300 muestras CSV entre 00:45:38.776 y 00:55:36.837 (intervalo seleccionado mediante comparación temporal numérica, no textual).
+
+CPU Tctl/Tdie media 67.93, min 43.5, max 71.2 °C; potencia total 48.25 W (32.73–63.60); PPT 47.10 W; uso 15.61%; reloj efectivo promedio global 674.79 MHz (incluye hilos inactivos); VID efectivo medio 1.28 V (solicitud, no tensión medida). Placa 27.12 °C; GTX 28.03 °C, RTX 28.74 °C. Bomba 2766 RPM; radiador 2914 (max 3040); SYS2 2440; trasero 2555; inferior monitorizado 2457 RPM. WHEA desde inicio: 0. CPU posterior 45.5 °C a las 00:57:28. Carga moderada de dos trabajadores, no prueba exhaustiva de estabilidad ni benchmark estándar. Repetir tras ajuste conservador con mismas condiciones. No se modificaron configuraciones.
