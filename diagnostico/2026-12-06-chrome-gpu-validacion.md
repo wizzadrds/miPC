@@ -1,0 +1,3 @@
+# Validación de preferencia GPU Chrome
+
+Tras reiniciar Chrome con preferencia Windows de alto rendimiento, NVIDIA-SMI confirma Chrome exclusivamente en RTX 5060 Ti. GTX sin monitor: cuatro muestras 0% GPU, P8, 9.65–9.76 W, 300 MHz núcleo, 405 MHz memoria, 32.8–33 °C, 25 MiB VRAM en captura final. Antes P0, 70–100%, 34–37 W, 2010/7000 MHz, ~37 °C. Reducción aproximada GTX 26 W (73%). RTX ahora 19.46–24.59 W, frente a ~16 W antes; ahorro conjunto aproximado menor que el de GTX sola, cargas no controladas. Sin cambios adicionales. Validación breve, no prueba prolongada. GTX sigue habilitada. Conectar futuros monitores a RTX si se desea mantener esta estrategia.
