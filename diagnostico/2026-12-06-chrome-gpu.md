@@ -1,0 +1,3 @@
+# Preferencia GPU de Chrome
+
+Tras mover el monitor a RTX, GTX sin pantalla activa sigue en P0, 70–100% y 34–37 W. Chrome y DWM mantienen contextos en ambas GPU. Se confirma preferencia Windows específica de GTX 1660 SUPER para Chrome: `SpecificAdapter=10DE&21C4&40131458;GpuPreference=1073741824;`. Con autorización se sustituye por `GpuPreference=2;` en HKCU Software Microsoft DirectX UserGpuPreferences para Chrome. Primer intento de concatenación incorrecto, corregido inmediatamente y valor final releído. Reversible restaurando valor anterior. No se cerró Chrome ni se modificaron voltajes. Reinicio de Chrome y medición pendientes; alto rendimiento no garantiza selección efectiva hasta verificar.
