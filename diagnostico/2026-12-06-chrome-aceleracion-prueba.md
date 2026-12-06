@@ -1,0 +1,3 @@
+# Prueba sin aceleración gráfica de Chrome
+
+Usuario desactivó aceleración y reinició Chrome. Cuatro muestras GTX P0 53–64%, 33.97–34.18 W, 36.6–36.9 °C; RTX P8 0–2%, 12.57–12.88 W. CPU total 33,9,14,12%. Último contador GPU destaca DWM 3D 55%, sin motor Copy de Chrome por encima del 3%. No hay línea base CPU comparable. Prueba anterior de Chrome aislado no válida porque Discord también estaba activo. Mejora parcial, no solución definitiva. Recomendación restaurar aceleración y diagnosticar composición de escritorio, ubicación de ventanas y enlace PCIe GTX Gen2 x1 observado anteriormente. Sin cambios remotos adicionales.
