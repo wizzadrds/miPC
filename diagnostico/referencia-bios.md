@@ -1,0 +1,2 @@
+# Referencia histórica de BIOS
+El usuario confirma que no ha cambiado el cableado desde la fotografía. Lecturas visibles: CPU1 1260 RPM, PUMP1 2772, System1 0, System2 2486, System3 1148, System4 2064. Correspondencias probables FanControl #1 PUMP1, #2 CPU1, #3 System1, #4 System2, #5 System3, #6 System4. No constituye confirmación física de los componentes. SYS_FAN3 Smart Fan Mode activo en la foto: 35 °C 30%, 50 °C 40%, 64 °C 65%, 80 °C 100%. Configuración histórica, no verificada actualmente. Mantener bomba y máximos intactos; ninguna curva nueva aplicada.
