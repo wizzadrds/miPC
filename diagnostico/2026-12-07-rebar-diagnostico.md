@@ -1,0 +1,3 @@
+# Diagnóstico ReBAR
+
+Lectura remota: Confirm-SecureBootUEFI True, arranque UEFI confirmado. Fecha SMBIOS 26/07/2022; identificadores de BIOS devueltos no permiten determinar versión MSI exacta. RTX BAR1 256 MiB, indicio de ReBAR no activo, pendiente confirmación en panel NVIDIA. RTX enlace actual Gen2 x8, máximo reportado Gen3 x8; falta medir bajo carga. GTX Gen2 x1. Above 4G y configuración CSM no leídas directamente. Guía MSI https://download.msi.com/archive/mnu_exe/desktop/Resizeable_Bar_SOP.pdf indica Settings > Advanced > PCI Subsystem Settings. Próximo paso verificar panel NVIDIA y menú BIOS antes de autorizar cambios. Sin modificaciones ni reinicios.
