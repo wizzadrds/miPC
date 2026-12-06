@@ -1,0 +1,5 @@
+# Reparto de aplicaciones entre GPU
+
+Objetivo explícito: GTX 1660 SUPER para tareas básicas y RTX 5060 Ti para juegos y diseño. Dos monitores activos, ambas GPU con pantalla activa. Antes del cambio GTX 34.1 W, 60%; RTX 19.5 W, 5% (muestra puntual).
+
+Preferencias verificadas en HKCU Software Microsoft DirectX UserGpuPreferences: Chrome, Discord Canary, Visual Studio Community e Insiders a GTX; Blender y OBS Studio a RTX. Formato específico GTX `SpecificAdapter=10DE&21C4&40131458;GpuPreference=1073741824;`, RTX `SpecificAdapter=10DE&2D04&F3281569;GpuPreference=1073741824;`. Reversión: Chrome `GpuPreference=2;`; Blender conservar valor RTX original; eliminar entradas de Discord, Visual Studio (ambas) y OBS, previamente ausentes. No se modificaron preferencias de juegos concretos ni configuraciones internas de aplicaciones. Discord puede requerir renovar preferencia tras actualización de ejecutable. Reiniciar aplicaciones y validar uso real y consumo con ventanas en monitor de su GPU. No se cerraron procesos ni se reinició Windows.
