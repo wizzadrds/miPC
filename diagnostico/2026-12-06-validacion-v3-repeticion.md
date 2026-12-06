@@ -1,0 +1,3 @@
+# Repetición de validación V3
+
+Inicio 20:26:24.855, duración 600,45 s, 297 muestras válidas, salida 0. Lector CSV corregido tras error inicial de sintaxis; prueba completa sin interrupciones. CPU min/media/max 49,8/65,7/68,1 °C; radiador 1800/2961,4/3061 RPM; probable bomba 2749/2779,8/2800 RPM; carga CPU 16,9 % media, potencia 44,6 W media; GTX 28,8 °C, RTX 28 °C, placa 27,4 °C medias. Referencia original CPU 71,82/78,4 °C media/máxima, potencia 47,57 W, carga 18,29 %. Margen observado 11,9 °C hasta límite de 80 °C. Diferencias de potencia impiden atribuir toda mejora a curva. V3 aceptada para reposo y carga moderada probada; pendiente carga intensa y GPU. Sin cambios adicionales de configuración.
