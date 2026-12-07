@@ -1,0 +1,3 @@
+# Afterburner: arranque automático
+
+Usuario guardó perfil RTX en ranura 1 y habilitó inicio con Windows, minimizado y aplicación al arranque. StartWithWindows=1, StartMinimized=1; tarea MSIAfterburner habilitada con disparador logon. RTX Startup VFCurve coincide exactamente con Profile1; PowerLimit=100, MemClkBoost=0. Captura visual coherente con 975 mV/~2879 MHz. GTX también tiene Startup guardado, PowerLimit=100, ThermalLimit=83, CoreClkBoost=0, MemClkBoost=0, curva presente no decodificada, FanMode=1. Sync=0. No se confirma curva GTX original ni modo ventilador mediante archivo únicamente. Pendiente comprobar interfaz GTX y reinicio autorizado. Usuario declinó prueba Blender adicional de 10 min; estabilidad prolongada pendiente de uso real. Sin cambios remotos.
