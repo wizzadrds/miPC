@@ -1,0 +1,3 @@
+# Controladores V0
+
+Auditoría solo lectura. AMD Chipset 8.09.28.1124, Ryzen Balanced 8.0.1.13, PSP5.46.0.0, SMBus5.12.0.44, PCI1.0.0.90, GPIO3.0.3.0 y 2.2.0.137. NVIDIA ambas GPU621.40, Realtek10.80.20.407, USB xHCI Microsoft10.0.26100.9974, TP-Link WiFi2023.70.109.2018 (2018, desconectado). Dispositivos con estado no OK: Hamachi y VirtualBox código22 (deshabilitados), XBOX Synthetic Gamepad Bus código10, servicio hipervisor Degraded, HypervisorPresent False. WHEA 24h 0 según consulta. Recuento USB por estado no visible en salida, no inferir. No se verificaron versiones más recientes contra fabricantes. Sin cambios, instalación ni reinicio. Investigar Xbox solo según uso y síntomas, no desactivar protecciones.
