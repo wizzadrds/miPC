@@ -1,0 +1,3 @@
+# SSD V4: observación térmica
+
+Captura HWiNFO a 6 min 12 s: KC3000 temperatura principal31 C y sensor3 77 C, ambos mínimo/máximo/media iguales. Vida restante100%, spare100%, sin advertencia ni fallo. Actividad media lectura/escritura redondeada0%, escritura acumulada de sesión3 MB. Sensor3 fijo sugiere posible lectura anómala, no demuestra error ni descarta temperatura real. Identidad del sensor no confirmada. No modificar ventilación ni realizar benchmark de escritura. Validar en uso habitual o con herramienta independiente si persiste. Optimización de escrituras A400 completada provisionalmente, diagnóstico térmico NVMe abierto. Captura no publicada por identificadores.
