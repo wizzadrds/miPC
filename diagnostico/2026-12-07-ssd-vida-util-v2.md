@@ -1,0 +1,3 @@
+# SSD V2: vida útil
+
+Usuario solicita prolongar vida del A400. Diez muestras de escritura C: media 204445 bytes/s, D: 0; ventana breve no extrapolable. IO por proceso incluye IO no disco, no atribuir escrituras físicas a Chrome. Paginación y TEMP en C:, se conservan. Usuario cambia manualmente destino de descargas Chrome a D:, verificado leyendo preferencia del perfil Default (solo unidad publicada). Sin traslado de archivos existentes solicitado, sin escrituras de benchmark ni cambios remotos de almacenamiento. Temperaturas principales A40026 C, KC3000 31 C. Inicio rápido habilitado y hibernación disponible; valorar según uso, sin cambio. Sensor3 NVMe pendiente. Ahorro de escrituras futuras depende del volumen de descargas.
