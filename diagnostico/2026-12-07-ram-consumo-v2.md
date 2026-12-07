@@ -1,0 +1,3 @@
+# RAM V2: SteelSeries
+
+Usuario confirma salida HyperX Cloud Flight Wireless y entrada HyperX QuadCast directas, no usa SteelSeries. Bajo autorización V1, StartupApproved Run HKLM SteelSeriesGG cambiado de 02-00-00-00-00-00-00-00-00-00-00-00 a 03 con timestamp; verificado. Procesos GG, GGEZ, Sonar, Engine y Prism detenidos; ausencia verificada. Sin desinstalar ni modificar drivers. Reversión: habilitar SteelSeries GG en aplicaciones de inicio y abrir GG. FanControl y Afterburner activos. Disponible 9.03 GiB frente a 8.68 V1 y 8.08 V0; comprometida 10.41 GiB. Diferencia disponible 0.95 GiB respecto V0, carga no idéntica. Audio funcional pendiente confirmación usuario. Widgets, Enlace Móvil y Xbox pendientes.
