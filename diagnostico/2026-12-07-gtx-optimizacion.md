@@ -1,0 +1,3 @@
+# GTX 1660 SUPER: evaluación de optimización
+
+Seis muestras con ambos monitores activos: GTX P8 en todas, 7.20–7.47 W (media 7.30 W), 29.1–29.3 °C, núcleo 300 MHz, memoria 405 MHz, utilización 0%, ventilador reportado 0%. Límite 125 W, mínimo configurable 70 W; enlace Gen2 x1. RTX 14.97–22.85 W. Único motor GPU superior a 3% en consulta final: Chrome 3D 7%, sin atribuir LUID a adaptador. Para tareas básicas no se recomienda undervolt ni reducir límite de potencia: no hay evidencia de beneficio en reposo. Enlace x1 sigue siendo limitación física potencial bajo carga; no se modifica. Sin cambios remotos. Muestra breve, no valida carga prolongada.
