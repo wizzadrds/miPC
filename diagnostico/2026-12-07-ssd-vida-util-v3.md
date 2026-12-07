@@ -1,0 +1,3 @@
+# SSD V3: hibernación
+
+Usuario indica apagar normalmente y autoriza powercfg /hibernate off. Comando exit0; powercfg /a confirma hibernación, inicio rápido y suspensión híbrida no disponibles, S3 disponible. Hiberfil.sys ausente tras cambio. Espacio libre C: 202.71 a 209.08 GiB, diferencia observada 6.37 GiB. FanControl y Afterburner activos. Sin reinicio. Reversión: powercfg /hibernate on; verificar inicio rápido y tipo de hibernación según preferencias previas (tipo original no confirmado). Arranque en frío puede tardar más. Reducción de escrituras no cuantificada, no recupera desgaste SMART. Paginación y TRIM intactos. Sensor3 KC3000 pendiente.
