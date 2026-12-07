@@ -1,0 +1,3 @@
+# Panel NVIDIA: revisión global
+
+Capturas del usuario: energía Normal, baja latencia Ultra, OpenGL selección automática, VSync desactivado, CUDA todas, filtrado Calidad, optimización enlazada Automático, caché predeterminada, límites FPS desactivados, refresco controlado por aplicación, triple búfer desactivado. Propuesta: baja latencia desactivada globalmente y personalizada por juego (Reflex si disponible), VSync controlada por aplicación, OpenGL RTX 5060 Ti con excepciones por programa si necesarias. Mantener energía Normal y demás ajustes. No se han aplicado cambios remotos; pendientes de confirmación manual. Beneficios de rendimiento/consumo no medidos. Lectura previa: driver 621.40 ambas GPU, pantallas activas, GTX 9.54 W P8 y RTX 16.59 W P5.
