@@ -213,3 +213,13 @@ finally:
 - [NVIDIA SMI](https://docs.nvidia.com/deploy/nvidia-smi/).
 - [Guía MSI de Afterburner](https://www.msi.com/support/technical_details/VGA_MSI_Utility_AfterBurner) y SDK incluido en instalación local (MACM y MAHM).
 - [Corsair CV650](https://www.corsair.com/es/es/p/psu/cp-9020236-eu/cv-series-cv650-650-watt-80-plus-bronze-certified-psu-cp-9020236-eu). 
+
+
+## 7. Ampliación: longevidad y eficiencia (2026-12-09)
+El usuario prioriza no acortar la vida útil. Se descartan aumento de voltaje, power limit por encima de 125 W, modificación de protecciones y firmware de rendimiento. Sin garantía de longevidad absoluta. Se explora exclusivamente reducción de techo de potencia con clocks/voltaje de fábrica. Prueba anterior adaptada a 240 lanzamientos CUDA por lote (aprox. 63 ms de kernel acumulado), 750 ms de pausa, 7 muestras válidas previstas por perfil; contexto nuevo, guardas de ambas GPU, restauración automática. No es estrés sostenido. No se toca la RTX.
+| Techo | Memoria útil mediana GB/s | Kernel ms | Temperatura posterior a muestras | Potencia posterior muestreada |
+|---|---:|---:|---:|---:|
+| 100 W | 144,47 | 0,2625 | 29 °C | 22,18–32,12 W |
+| 85 W | 144,56 | 0,2626 | 29–30 °C | 17,26–29,46 W |
+| 70 W | 144,49 | 0,2626 | 30 °C | 19,55–30,93 W |
+Integridad de muestra correcta. Primer ensayo 85 W abortó automáticamente al detectar RTX al 48% de utilización (17,67 W); se restauró GTX a 125 W/0 MHz. Se reintentó al regresar la RTX al reposo. Segundo ensayo 85 W y ensayo 70 W completados con guardas. Variabilidad puntual por cambios P-state: no se descarta ninguna muestra de las siete y se usa mediana. Con 70 W se reduce 44% el máximo permitido frente a 125 W, no consumo real medido; carga muy por debajo de los límites, por tanto no acredita rendimiento de carga pesada, ahorro energético real ni mayor vida útil. Candidato de bajo consumo para tareas básicas, no perfil permanente. Por la regla de no retener ajustes sin ventaja inequívoca se restauró configuración inicial, sin persistencia. Verificación final GTX 28,8 °C, 5,99 W, P8, 0% GPU/fan, 125 W; RTX 34,35 °C, 16,44 W, P8, 180 W, 0% fan. No reinicios, no firmware, no OC. Escalón 2 de aumentar potencia descartado por nuevo objetivo y alimentación compartida. Curva punto por punto sigue pendiente si se puede aislar y verificar. 
