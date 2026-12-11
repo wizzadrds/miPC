@@ -1,0 +1,18 @@
+# AsiaHorse UMBRA — mapa de conexiones
+
+Actualizado: 2026-12-11. Controlador ARGB 5 V y PWM de 10 canales. Conexiones confirmadas por el usuario; las restantes están pendientes de confirmar.
+
+| Canal | PWM | ARGB | Ventilador | Estado |
+|---|---|---|---|---|
+| 1 | PWM1 | ARGB1 | — | Pendiente |
+| 2 | PWM2 | ARGB2 | — | Pendiente |
+| 3 | PWM3 | ARGB3 | Inferior derecho | Conectado |
+| 4 | PWM4 | ARGB4 | Trasero inferior | Conectado |
+| 5 | PWM5 | ARGB5 | — | Pendiente |
+| 6 | PWM6 | ARGB6 | — | Pendiente |
+| 7 | PWM7 | ARGB7 | — | Pendiente |
+| 8 | PWM8 | ARGB8 | — | Pendiente |
+| 9 | PWM9 | ARGB9 | — | Pendiente |
+| 10 | PWM10 | ARGB10 | — | Pendiente |
+
+Placa MSI B450-A PRO MAX: no conectar ARGB de 5 V a JRGB1 de 12 V. Alimentación y USB del hub pendientes de confirmación. Funcionamiento todavía no verificado.
