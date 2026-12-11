@@ -11,10 +11,10 @@ Actualizado: 2026-12-11. Controlador ARGB 5 V y PWM de 10 canales. Conexiones co
 | 5 | PWM5 | ARGB5 | Trasero superior | Conectado |
 | 6 | PWM6 | ARGB6 | — | Pendiente |
 | 7 | PWM7 | ARGB7 | — | Pendiente |
-| 8 | PWM8 | ARGB8 | Tres ventiladores laterales del radiador (canal compartido) | Previsto, pendiente de verificar |
+| 8 | Libre | ARGB8 | Tres ventiladores laterales del radiador (solo LED) | ARGB conectado |
 | 9 | PWM9 | ARGB9 | Inferior izquierdo | Conectado |
 | 10 | PWM10 | ARGB10 | Inferior central | Conectado |
 
 Placa MSI B450-A PRO MAX: no conectar ARGB de 5 V a JRGB1 de 12 V. Alimentación y USB del hub pendientes de confirmación. Funcionamiento todavía no verificado.
 
-Canal 8: tres ventiladores laterales agrupados según el usuario. Confirmar conexión y suma de corrientes frente al límite por puerto PWM y ARGB de la revisión del hub antes de encender; control agrupado, no individual. Mantener bomba independiente.
+Canal 8: solo iluminación del radiador agrupada en ARGB8; PWM8 libre. Cable FAN permanece en CPU_FAN1 y cable PUMP permanece en PUMP_FAN1 de la placa, según el usuario. Confirmar consumo ARGB agregado frente al límite del puerto antes de encender. Control de velocidad del radiador desde placa/refrigeración, no desde UMBRA.
