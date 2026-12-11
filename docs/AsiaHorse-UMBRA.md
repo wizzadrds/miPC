@@ -12,7 +12,7 @@ Actualizado: 2026-12-11. Controlador ARGB 5 V y PWM de 10 canales. Conexiones co
 | 6 | PWM6 | ARGB6 | — | Pendiente |
 | 7 | PWM7 | ARGB7 | — | Pendiente |
 | 8 | PWM8 | ARGB8 | — | Pendiente |
-| 9 | PWM9 | ARGB9 | — | Pendiente |
+| 9 | PWM9 | ARGB9 | Inferior izquierdo | Conectado |
 | 10 | PWM10 | ARGB10 | Inferior central | Conectado |
 
 Placa MSI B450-A PRO MAX: no conectar ARGB de 5 V a JRGB1 de 12 V. Alimentación y USB del hub pendientes de confirmación. Funcionamiento todavía no verificado.
