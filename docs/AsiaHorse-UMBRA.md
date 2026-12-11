@@ -8,7 +8,7 @@ Actualizado: 2026-12-11. Controlador ARGB 5 V y PWM de 10 canales. Conexiones co
 | 2 | PWM2 | ARGB2 | — | Pendiente |
 | 3 | PWM3 | ARGB3 | Inferior derecho | Conectado |
 | 4 | PWM4 | ARGB4 | Trasero inferior | Conectado |
-| 5 | PWM5 | ARGB5 | — | Pendiente |
+| 5 | PWM5 | ARGB5 | Trasero superior | Conectado |
 | 6 | PWM6 | ARGB6 | — | Pendiente |
 | 7 | PWM7 | ARGB7 | — | Pendiente |
 | 8 | PWM8 | ARGB8 | — | Pendiente |
